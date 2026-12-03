@@ -2751,9 +2751,9 @@ function renderCS(k){
  let head='';
  if(S.done){
   let ok=0,wr=0,bo=0;ex.q.forEach((q,i)=>{const a=S.a[i];if(a==null)bo++;else if(a===q[3])ok++;else wr++});
-  const net=Math.max(0,ok-wr/4),puan=Math.round(net/n*100);
+  const puan=Math.round(ok/n*100);
   head=`<div class="cs-res"><div class="big"><b>${ok}</b><span>doğru</span></div><div class="big r"><b>${wr}</b><span>yanlış</span></div><div class="big"><b>${bo}</b><span>boş</span></div><div class="big"><b>${puan}</b><span>puan*</span></div></div>
-  <p class="cs-not">*AÖF usulü: 4 yanlış 1 doğruyu götürür, 100 üzerinden. ${wr+bo?`Yanlış ve boşların <a href="#${k}-yan">Yanlışlarım</a>'a eklendi.`:'Hepsi doğru, tebrikler!'}</p>
+  <p class="cs-not">*100 üzerinden, doğru sayısına göre. ${wr+bo?`Yanlış ve boşların <a href="#${k}-yan">Yanlışlarım</a>'a eklendi.`:'Hepsi doğru, tebrikler!'}</p>
   <button class="btn cs-again" data-c="${k}">Bu sınavı yeniden çöz</button>`;
  }
  box.innerHTML=head+ex.q.map((q,i)=>{
