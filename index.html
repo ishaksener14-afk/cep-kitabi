@@ -205,9 +205,18 @@ nav.tabs:empty{display:none}
 .cs-res .big.r b{color:var(--red)}
 .cs-res .big span{font-size:13px;color:var(--mut);font-weight:600}
 .cs-not{font-size:14.5px;color:var(--mut)}
-.csf button.bitti::after{content:" ✓";color:var(--grn)}
+.filt2 button.bitti::after{content:" ✓";color:var(--grn)}
 .csf button.on.bitti::after{color:#fff}
 .cq h4{white-space:normal}
+.lnk{background:none;border:0;padding:0;font:inherit;color:var(--bord);text-decoration:underline;cursor:pointer}
+.sikn{display:inline-block;background:var(--bord);color:#fff;border-radius:999px;padding:2px 9px;margin-right:4px;font-weight:700}
+.sik .sik-h{display:none;font-size:14px;color:var(--mut);margin-top:4px}
+.sikbox.gizli .sik{cursor:pointer}.sikbox.gizli .sik .sik-g{display:none}.sikbox.gizli .sik .sik-h{display:block}
+.sikbox.gizli .sik.ac .sik-g{display:block}.sikbox.gizli .sik.ac .sik-h{display:none}
+.filt2{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.filt2 button{font:600 15px Figtree,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 14px;min-height:44px;cursor:pointer}
+.filt2 button.on{background:var(--bord);color:#fff;border-color:var(--bord)}
+.filt2 button:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
 </style>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Cep Kitabı"><meta name="theme-color" content="#1d1a1c"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.json">
 <style>header.top{padding-top:env(safe-area-inset-top)}html{scroll-padding-top:calc(120px + env(safe-area-inset-top))}.view{padding-bottom:calc(60px + env(safe-area-inset-bottom))}</style></head>
@@ -2720,10 +2729,11 @@ X.siy.push(
 [4,"Önemli toplumsal olay olarak bilinen krizler en çok kimin gündemini etkiler?",["Ülkelerin","Etnik grupların","Yaşlıların","Yetişkinlerin","Erişkinlerin"],0,"Krizler ülkelerin gündemini etkiler.","Kriz = ülke meselesi."]
 ]});
 
+
 /* ===== ÇIKMIŞ SORULAR + YANLIŞLARIM ===== */
 (function(){
 const CSK='cep-cs',YNK='cep-yan';
-let CS={},YN={};
+let CS={},YN={};const SIK={"hukuk":[[[1,14],[2,14],[3,12],[4,14]],[[2,3],[3,2],[4,2]],[[0,4],[1,9],[4,7]],[[0,5],[1,6],[2,6]],[[2,8],[3,8],[4,9]],[[1,10],[2,12],[3,14]],[[2,16],[3,17],[4,16]],[[0,0],[1,0]],[[1,4],[4,0]],[[3,1],[4,4]],[[0,2],[4,6]],[[0,6],[1,8]],[[1,7],[3,9]],[[3,7],[4,8]],[[0,8],[2,13]],[[0,9],[1,12]],[[1,11],[3,10]],[[2,10],[3,11]],[[1,15],[3,15]],[[2,17],[3,16]],[[2,18],[4,19]]],"hab":[[[1,13],[2,14],[3,10],[4,14]],[[1,0],[2,3],[3,0]],[[1,6],[2,8],[4,6]],[[0,10],[2,19],[3,15]],[[1,18],[2,18],[4,16]],[[1,1],[2,1]],[[1,4],[3,3]],[[2,0],[4,3]],[[3,4],[4,0]],[[1,7],[2,5]],[[2,7],[3,7]],[[2,10],[4,8]],[[3,9],[4,7]],[[1,14],[2,13]],[[2,9],[3,13]],[[3,12],[4,13]],[[2,15],[3,17]],[[2,17],[4,19]]],"medya":[[[0,3],[1,4],[3,1],[4,3]],[[0,14],[1,10],[3,14]],[[1,11],[3,12],[4,13]],[[0,15],[1,16],[3,16]],[[0,16],[2,14],[3,18]],[[2,18],[3,17],[4,16]],[[0,1],[2,3]],[[0,4],[1,1]],[[1,3],[3,2]],[[2,0],[3,4]],[[2,2],[4,1]],[[0,7],[3,8]],[[1,8],[4,9]],[[2,5],[4,7]],[[2,9],[4,6]],[[0,13],[2,10]],[[1,12],[2,13]],[[2,11],[4,12]]],"siy":[[[0,4],[1,9],[2,5]],[[0,9],[3,5],[4,7]],[[1,11],[2,10],[3,14]],[[2,14],[3,12],[4,10]],[[1,19],[2,19],[4,18]],[[2,15],[3,16],[4,17]],[[1,1],[4,1]],[[1,3],[3,4]],[[1,4],[2,3]],[[2,4],[3,2]],[[3,1],[4,3]],[[0,5],[2,7]],[[1,7],[2,8]],[[2,9],[3,8]],[[0,10],[4,13]],[[0,16],[1,13]],[[1,10],[4,12]],[[2,13],[4,11]],[[0,11],[2,17]],[[1,17],[2,18]]]};
 try{CS=JSON.parse(localStorage.getItem(CSK)||'{}')||{}}catch(e){CS={}}
 try{YN=JSON.parse(localStorage.getItem(YNK)||'{}')||{}}catch(e){YN={}}
 const save=()=>{try{localStorage.setItem(CSK,JSON.stringify(CS));localStorage.setItem(YNK,JSON.stringify(YN))}catch(e){}};
@@ -2738,32 +2748,45 @@ C.forEach(c=>{
  const tot=E.reduce((a,e)=>a+e.q.length,0);
  holder.insertAdjacentHTML('beforeend',`
  <section class="view" id="v-${k}-cs"><div class="hero"><div class="wrap"><div class="k">${esc(c.n)} · 5 ara sınav · ${tot} soru</div><h2>Çıkmış sorular</h2><p>Bir sınav seç, gerçek sınav gibi çöz. Cevaplar sonda görünür; yanlışların açıklamasıyla Yanlışlarım'a eklenir.</p></div></div>
- <div class="wrap"><div class="filt csf" data-c="${k}">${E.map((e,i)=>`<button data-e="${i}">${esc(e.y)}</button>`).join('')}</div><div class="csbox" data-c="${k}"></div></div></section>
+ <div class="wrap"><div class="filt2 csf" data-c="${k}">${E.map((e,i)=>`<button data-e="${i}">${esc(e.y)}</button>`).join('')}<button data-e="mix">🎲 Karışık deneme</button></div><div class="csbox" data-c="${k}"></div></div></section>
+ <section class="view" id="v-${k}-sik"><div class="hero"><div class="wrap"><div class="k">${esc(c.n)} · son 5 ara sınav</div><h2>Sık çıkanlar</h2><p>En az iki sınavda sorulmuş ${(SIK[k]||[]).length} soru. Sınav sabahı bunlara göz at; en çok çıkan en üstte.</p></div></div>
+ <div class="wrap"><div class="filt2"><button class="sikt" data-c="${k}">Cevapları gizle (kendini dene)</button></div><div class="sikbox" data-c="${k}"></div></div></section>
  <section class="view" id="v-${k}-yan"><div class="hero"><div class="wrap"><div class="k">${esc(c.n)}</div><h2>Yanlışlarım</h2><p>Çıkmış sorularda yanlış yaptığın ya da boş bıraktığın sorular, doğrusu ve akılda kalıcı açıklamasıyla burada.</p></div></div>
  <div class="wrap"><div class="ynbox" data-c="${k}"></div></div></section>`);
 });
 
+function lst(k){const c=cur[k];if(c==='mix')return st(k,'mix').list||[];return X[k][c].q.map((q,i)=>[c,i])}
+function makeMix(k){const E=X[k],by={1:[],2:[],3:[],4:[]};E.forEach((ex,e)=>ex.q.forEach((q,i)=>(by[q[0]]=by[q[0]]||[]).push([e,i])));
+ const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ let out=[];Object.keys(by).forEach(u=>out=out.concat(sh(by[u]).slice(0,5)));
+ if(out.length<20){const rest=sh(E.flatMap((ex,e)=>ex.q.map((q,i)=>[e,i])).filter(p=>!out.some(o=>o[0]===p[0]&&o[1]===p[1])));out=out.concat(rest.slice(0,20-out.length))}
+ out.sort((a,b)=>E[a[0]].q[a[1]][0]-E[b[0]].q[b[1]][0]);CS[k].mix={list:out,a:{},done:false};save()}
 function renderCS(k){
  const box=document.querySelector(`.csbox[data-c="${k}"]`);if(!box)return;
- const ei=cur[k],ex=X[k][ei],S=st(k,ei);
- document.querySelectorAll(`.csf[data-c="${k}"] button`).forEach(b=>{const s=CS[k][b.dataset.e];b.classList.toggle('on',+b.dataset.e===ei);b.classList.toggle('bitti',!!(s&&s.done))});
- const n=ex.q.length,marked=Object.keys(S.a).length;
- let head='';
+ const ei=cur[k],mix=ei==='mix',S=st(k,ei);
+ document.querySelectorAll(`.csf[data-c="${k}"] button`).forEach(b=>{const v=b.dataset.e,s=CS[k][v];b.classList.toggle('on',String(ei)===v);b.classList.toggle('bitti',!!(s&&s.done))});
+ if(mix&&!(S.list&&S.list.length)){box.innerHTML=`<div class="card" style="margin-top:14px"><p style="margin-top:0"><b>Karışık deneme</b>: beş sınavın ${X[k].reduce((a,e)=>a+e.q.length,0)} sorusundan, her üniteden 5 olmak üzere rastgele 20 soru. Her seferinde farklı sorular gelir.</p><button class="btn mixnew" data-c="${k}">Deneme oluştur</button></div>`;return}
+ const LS=lst(k),n=LS.length,marked=Object.keys(S.a).length;
+ let head=mix&&!S.done?`<p class="cs-not" style="margin-top:14px">Rastgele 20 soru · <button class="lnk mixnew" data-c="${k}">başka sorular getir</button></p>`:'';
  if(S.done){
-  let ok=0,wr=0,bo=0;ex.q.forEach((q,i)=>{const a=S.a[i];if(a==null)bo++;else if(a===q[3])ok++;else wr++});
+  let ok=0,wr=0,bo=0;LS.forEach(([e,i],p)=>{const q=X[k][e].q[i],a=S.a[p];if(a==null)bo++;else if(a===q[3])ok++;else wr++});
   const puan=Math.round(ok/n*100);
   head=`<div class="cs-res"><div class="big"><b>${ok}</b><span>doğru</span></div><div class="big r"><b>${wr}</b><span>yanlış</span></div><div class="big"><b>${bo}</b><span>boş</span></div><div class="big"><b>${puan}</b><span>puan*</span></div></div>
   <p class="cs-not">*100 üzerinden, doğru sayısına göre. ${wr+bo?`Yanlış ve boşların <a href="#${k}-yan">Yanlışlarım</a>'a eklendi.`:'Hepsi doğru, tebrikler!'}</p>
-  <button class="btn cs-again" data-c="${k}">Bu sınavı yeniden çöz</button>`;
+  <button class="btn ${mix?'mixnew':'cs-again'}" data-c="${k}">${mix?'Yeni karışık deneme':'Bu sınavı yeniden çöz'}</button>`;
  }
- box.innerHTML=head+ex.q.map((q,i)=>{
-  const a=S.a[i];let cls='',fb='';
+ box.innerHTML=head+LS.map(([e,qi],i)=>{
+  const q=X[k][e].q[qi],a=S.a[i];let cls='',fb='';
   if(S.done){cls=a==null?' bos':a===q[3]?' ok':' no';
    fb=a===q[3]?`<div class="cs-fb ok">✓ Doğru</div>`:`<div class="cs-fb no">${a==null?'Boş bıraktın.':'Senin cevabın: '+L[a]+') '+esc(q[2][a])}<br><b>Doğrusu: ${L[q[3]]}) ${esc(q[2][q[3]])}</b></div><div class="cs-why"><b>Neden?</b> ${esc(q[4])}</div><div class="box ipu"><span class="tag">Akılda tut</span><p>${esc(q[5])}</p></div>`}
-  return `<div class="q cq${cls}" data-i="${i}"><div class="n">Soru ${i+1} · Ünite ${q[0]}</div><h4>${nl(q[1])}</h4>${q[2].map((o,j)=>{let c='';if(S.done){if(j===q[3])c=' dogru';else if(j===a)c=' yanlis'}else if(j===a)c=' sec';return `<button class="copt${c}" data-k="${k}" data-i="${i}" data-j="${j}"${S.done?' disabled':''}>${L[j]}) ${esc(o)}</button>`}).join('')}${fb}</div>`}).join('')
+  return `<div class="q cq${cls}"><div class="n">Soru ${i+1}${mix?' · '+esc(X[k][e].y):''} · Ünite ${q[0]}</div><h4>${nl(q[1])}</h4>${q[2].map((o,j)=>{let c='';if(S.done){if(j===q[3])c=' dogru';else if(j===a)c=' yanlis'}else if(j===a)c=' sec';return `<button class="copt${c}" data-k="${k}" data-i="${i}" data-j="${j}"${S.done?' disabled':''}>${L[j]}) ${esc(o)}</button>`}).join('')}${fb}</div>`}).join('')
   +(S.done?'':`<div class="score"><span>${marked} / ${n} işaretlendi</span><button class="cs-fin" data-c="${k}">Bitir, sonucu gör</button></div>`);
 }
-
+function renderSIK(k){
+ const box=document.querySelector(`.sikbox[data-c="${k}"]`);if(!box)return;
+ box.innerHTML=(SIK[k]||[]).map(g=>{const [e,i]=g[g.length-1],q=X[k][e].q[i];
+  return `<div class="q cq sik"><div class="n"><span class="sikn">${g.length} sınavda</span> ${g.map(p=>esc(X[k][p[0]].y.replace(' Güz',''))).join(' · ')} · Ünite ${q[0]}</div><h4>${nl(q[1])}</h4><div class="sik-g"><div class="cs-fb ok">${L[q[3]]}) ${esc(q[2][q[3]])}</div>${q[4].length>30?`<div class="cs-why">${esc(q[4])}</div>`:''}<div class="box ipu"><span class="tag">Akılda tut</span><p>${esc(q[5])}</p></div></div><div class="sik-h">Cevabı görmek için dokun</div></div>`}).join('');
+}
 function renderYN(k){
  const box=document.querySelector(`.ynbox[data-c="${k}"]`);if(!box)return;
  const ids=Object.keys(YN[k]);
@@ -2785,16 +2808,19 @@ function renderYN(k){
 
 document.addEventListener('click',e=>{
  const t=e.target;
- const eb=t.closest('.csf button');if(eb){const k=eb.parentElement.dataset.c;cur[k]=+eb.dataset.e;renderCS(k);return}
+ const eb=t.closest('.csf button');if(eb){const k=eb.parentElement.dataset.c,v=eb.dataset.e;cur[k]=v==='mix'?'mix':+v;renderCS(k);return}
+ const mn=t.closest('.mixnew');if(mn){const k=mn.dataset.c;makeMix(k);renderCS(k);window.scrollTo(0,0);return}
+ const sk=t.closest('.sikt');if(sk){const b=document.querySelector(`.sikbox[data-c="${sk.dataset.c}"]`);const g=b.classList.toggle('gizli');b.querySelectorAll('.sik').forEach(x=>x.classList.remove('ac'));sk.classList.toggle('on',g);sk.textContent=g?'Cevapları göster':'Cevapları gizle (kendini dene)';return}
+ const sc=t.closest('.sikbox.gizli .sik');if(sc){sc.classList.toggle('ac');return}
  const o=t.closest('.copt');
  if(o&&!o.disabled){const k=o.dataset.k;
   if(o.classList.contains('yr')){retry[k+o.dataset.id]=+o.dataset.j;renderYN(k);return}
   const i=+o.dataset.i,S=st(k,cur[k]);if(S.done)return;const j=+o.dataset.j;
   if(S.a[i]===j)delete S.a[i];else S.a[i]=j;save();renderCS(k);return}
  const fin=t.closest('.cs-fin');
- if(fin){const k=fin.dataset.c,S=st(k,cur[k]),ex=X[k][cur[k]],bos=ex.q.length-Object.keys(S.a).length;
+ if(fin){const k=fin.dataset.c,S=st(k,cur[k]),LS=lst(k),bos=LS.length-Object.keys(S.a).length;
   if(bos&&!confirmBos(fin,bos))return;
-  S.done=true;ex.q.forEach((q,i)=>{const id=cur[k]+'-'+i;if(S.a[i]!==q[3])YN[k][id]={e:cur[k],i,a:S.a[i]??null,t:Date.now()}});
+  S.done=true;LS.forEach(([e,i],p)=>{const q=X[k][e].q[i];if(S.a[p]!==q[3])YN[k][e+'-'+i]={e,i,a:S.a[p]??null,t:Date.now()}});
   save();renderCS(k);renderYN(k);paintYan();window.scrollTo(0,0);return}
  const ag=t.closest('.cs-again');if(ag){const k=ag.dataset.c;CS[k][cur[k]]={a:{},done:false};save();renderCS(k);window.scrollTo(0,0);return}
  const ys=t.closest('.yshow');if(ys){retry[ys.dataset.k+ys.dataset.id]=-1;renderYN(ys.dataset.k);return}
@@ -2805,7 +2831,7 @@ document.addEventListener('click',e=>{
 function confirmBos(b,n){if(b.dataset.sure)return true;b.dataset.sure=1;b.textContent=`${n} boş soru var. Yine de bitir`;return false}
 function paintYan(){document.querySelectorAll('.course').forEach(a=>{const k=(a.getAttribute('href')||'').slice(1).split('-')[0];let s=a.querySelector('.yc');const n=yanCount(k);if(!s){s=document.createElement('div');s.className='pc yc';a.appendChild(s)}s.textContent=n?`Yanlışlarım: ${n} soru`:''});}
 window.paintYan=paintYan;
-C.forEach(c=>{if(X[c.k]){const f=Object.keys(CS[c.k]).find(e=>!CS[c.k][e].done&&Object.keys(CS[c.k][e].a).length);if(f!=null)cur[c.k]=+f;renderCS(c.k);renderYN(c.k)}});
+C.forEach(c=>{if(X[c.k]){const f=Object.keys(CS[c.k]).find(e=>!CS[c.k][e].done&&Object.keys(CS[c.k][e].a).length);if(f!=null)cur[c.k]=f==='mix'?'mix':+f;renderCS(c.k);renderYN(c.k);renderSIK(c.k)}});
 })();
 
 /* ilerleme */
@@ -2829,7 +2855,7 @@ function paint(){
  document.getElementById('htitle').textContent=c.s;
  document.getElementById('hleft').innerHTML='<a class="back" href="#home">← Dersler</a>';
  document.getElementById('prog').textContent=`${cnt(k)}/4`;
- const T=[['u1','Ünite 1'],['u2','Ünite 2'],['u3','Ünite 3'],['u4','Ünite 4'],['karis','Karıştırılanlar'],['test','Test'],['songun','Son Gün'],['cikmis','Çıkmış Konular'],['cs','Çıkmış Sorular'],['yan','Yanlışlarım']].filter(([id])=>document.getElementById('v-'+k+'-'+id));
+ const T=[['u1','Ünite 1'],['u2','Ünite 2'],['u3','Ünite 3'],['u4','Ünite 4'],['karis','Karıştırılanlar'],['test','Test'],['songun','Son Gün'],['cikmis','Çıkmış Konular'],['cs','Çıkmış Sorular'],['sik','Sık Çıkanlar'],['yan','Yanlışlarım']].filter(([id])=>document.getElementById('v-'+k+'-'+id));
  tabs.innerHTML=T.map(([id,t])=>{const vid=k+'-'+id;return `<a href="#${vid}" class="${vid===v?'on':''}${done[vid]?' done':''}"><i class="ok"></i>${t}</a>`}).join('');
  const on=tabs.querySelector('.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'});
 }
