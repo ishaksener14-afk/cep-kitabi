@@ -126,6 +126,11 @@ table.t th{background:var(--bord);color:#fff;font-weight:700}
 .result b{display:block;font:800 44px/1 Archivo,sans-serif;color:var(--bord)}
 .result span{color:var(--mut);font-size:15px}
 .result .rr{display:flex;justify-content:center;gap:16px;margin-top:10px;font-weight:700;font-size:15px}
+.gsl{display:grid;gap:12px;margin-top:16px}
+.gsi{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--bord);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.gsi b{font:800 19px/1.2 Archivo,sans-serif}.gsi span{grid-column:1;color:var(--mut);font-size:15px}.gsi span b{font-size:15px;color:var(--bord)}.gsi i{grid-row:1/3;grid-column:2;font-style:normal;font-size:22px;color:var(--bord)}
+.back2{color:var(--bord);font-weight:700;text-decoration:none;font-size:15px}
+@media(min-width:900px){.gsl{grid-template-columns:1fr 1fr}}
 .donebtn{display:flex;justify-content:center;margin:28px 0 0}
 .donebtn button{background:var(--bord);color:#fff;border:0;border-radius:999px;padding:13px 22px;font:700 16px Figtree,sans-serif;min-height:48px;cursor:pointer}
 .donebtn button.ok{background:var(--grn);color:#fff}
@@ -754,6 +759,7 @@ ck:[
 [2,'Altschull’un yaklaşımını diğerlerinden ayıran temel düşünce nedir?',['Medyanın ekonomik, siyasal ve toplumsal güç odaklarından bütünüyle bağımsız olamayacağı','Medyanın ulusal kalkınmanın aracı olduğu','Yerel medyanın önemi','Gerçeğin özgür tartışmayla bulunacağı','Medyanın toplumsal sorumluluğu'],0,'Medya güç odaklarının sesidir.',1],
 [2,'Dört Kuram’a Gelişmeci ve Katılımcı Demokratik kuramları ekleyerek Altı Normatif Kuram’ı geliştiren kimdir?',['Denis McQuail','J. Herbert Altschull','John Stuart Mill','John Milton','Jürgen Habermas'],0,'McQuail.',2],
 [2,'Liberal ekonominin temsilcisi olan ve “görünmez el”in ekonomiyi dengeleyeceğini savunan düşünür kimdir?',['Adam Smith','Karl Marx','Thomas Piketty','Henry Adams','Lewis Carroll'],0,'Adam Smith.',3],
+[2,'Gelişmekte olan ülkelerde gazetecilerin modernleşmenin aracı olduğu, devletin kalkınma için medyayı yönlendirip sınırlandırabileceği anlayış hangisidir?',['Gelişmeci Kuram','Serbest Pazar Modeli','İlerleme Modeli','Özgürlükçü Kuram','Katılımcı Demokratik Kuram'],0,'McQuail’in eklediği kuramlardan.',1],
 [2,'Siebert, Peterson ve Schramm’ın 1954’te yayımladığı en bilinen basın sınıflandırması hangisidir?',['Basının Dört Kuramı','Leviathan','Altschull sınıflandırması','Liberal kuram','Otoriter kuram'],0,'Four Theories of the Press.',2],
 [2,'Gazete için ruhsat zorunluluğu, doğrudan sansür ve iktidarı eleştirememe ile monarşinin mutlak gücüne dayanan kuram hangisidir?',['Otoriter kuram','Liberal kuram','Toplumsal sorumluluk','Gelişmeci kuram','Katılımcı kuram'],0,'Otoriter kuram.',3],
 [2,'1947’de Chicago Üniversitesi öncülüğünde kurulan komisyonun basın özgürlüğü ile sorumluluğu arasındaki çelişkiye dikkat çeken raporu hangisidir?',['Hutchins Raporu','Serbest Dolaşım İlkesi','Liberal Kuram','Özgürlükçü Anlayış','MacBride Raporu'],0,'Hutchins Komisyonu toplumsal sorumluluk kuramının temelidir.',1],
@@ -790,6 +796,7 @@ ck:[
 [3,'Haber ve bilgi hakkında hangileri doğrudur?',['Haber zamanlılıkla değer kazanır; bilgi kanıtla temellendirilmiş önermedir; bilgi süreci veriden başlar.','Haber olayın kendisidir.','Bilgi kanıt gerektirmez.','Haber güncellikle ilgisizdir.','Bilgi ve haber aynı şeydir.'],0,'“Haber olayın kendisidir” yanlıştır.',1],
 [3,'Habercilerin kanunlarla çizilen sorumlulukları ile topluma karşı sorumlulukları sırasıyla nasıl adlandırılır?',['Yasal / kamusal sorumluluklar','Siyasal / sosyolojik','Kurumsal / insani','Tüzel / kişisel','Resmî / mesleki'],0,'Yasal ve kamusal sorumluluk.',1],
 [3,'Habercilikte “atlatma haber” ne demektir?',['Haberi herkesten önce vermek','Haberi hızlıca kontrol etmek','Belgeleri ham yayımlamak','Doğruluğu test etmek','Haberi merkeze iletmek'],0,'Rakiplerden önce verilen haber.',1],
+[4,'Medya, sosyal medya ve World Wide Web için doğru tanımlar hangisidir?',['Medya: kitlesel iletişime imkân sağlayan tüm ortamlar · Sosyal medya: eşzamanlı içerik paylaşımının izlendiği dijital platformlar · WWW: dünyayı saran bilgisayar ağı','Medya: dünyayı saran ağ · Sosyal medya: kitlesel ortamlar · WWW: dijital platformlar','Medya: dijital platformlar · Sosyal medya: dünyayı saran ağ · WWW: kitlesel ortamlar','Üçü de aynı şeydir','Medya yalnız gazetedir'],0,'Sınavda 1-L, 3-M, 5-K eşleşmesi.',2],
 [4,'Haber ögeleri hangi formüldeki kaç sorunun yanıtından oluşur?',['5N1K / altı','1K4N / beş','3K2N / beş','4K1N / beş','5K2N / yedi'],0,'Ne, nerede, ne zaman, nasıl, neden, kim.',1],
 [4,'Telgraf hattının sık kesildiği dönemde okurun ana unsurları hemen görebilmesi için doğan yazma tekniği hangisidir? (Bilgiler en önemliden en az önemliye sıralanır.)',['Ters piramit','Piramit','Kronolojik dizi','Dörtgen','Konuşma dili'],0,'Ters piramit.',3],
 [4,'“Depremde evi yıkılan yaşlı kadın geceyi torunlarıyla otomobilde geçirdi…” diye hikâye gibi başlayan giriş türü hangisidir?',['Öyküleyici giriş','Özetleyici giriş','Genelleyici giriş','Alıntılı giriş','Zıtlık girişi'],0,'Öyküleyici.',1],
@@ -824,6 +831,7 @@ ck:[
 [6,'Haber fotoğraflarına eşlik eden kısa metinlere ne denir?',['Fotoğraf altı yazısı','Fotoğraf spotu','Foto-story','Foto-type','Perfore'],0,'Fotoğraf altı yazısı.',2],
 [6,'Fotoğraf kompozisyonunda keskinliği etkileyenlerden biri değildir?',['Bakacın uygunluğu','Netleme','Objektifin ayırma gücü','Odak uzaklığı','Diyafram'],0,'Bakaç kadrajlamaya yarar.',2],
 [6,'Osmanlı’da eğitimli fotoğraf kadroları hangi yıllarda yetişmeye başladı ve hangi yayın foto muhabirliği açısından öne çıktı?',['1870’ler / Servet-i Fünun','1740’lar / Şahbal','1830’lar / Anadolu Mecmuası','1900’ler / Yeni Sabah','1760’lar / Tercüman-ı Hakikat'],0,'1870’ler ve Servet-i Fünun.',2],
+[6,'Kompozisyonda keskinlik netlemeye, objektifin ayırma gücüne, ------- uzaklığına ve diyafram değerine bağlıdır; örneğin odak uzaklığı ------- olan objektiflerde keskinlik alanı daralır.',['Odak / fazla','Işık / şiddetli','Mesafe / daha az','Fotoğrafçının / parlak','Tripod / karanlık'],0,'Odak uzaklığı arttıkça netlik derinliği azalır.',1],
 [6,'AP foto muhabiri olarak 2. Körfez Savaşı fotoğrafıyla 2005’te Pulitzer kazanan Türk kimdir?',['Murad Sezer','Ara Güler','Arif Aşçı','Ahmet Yeşiltepe','Oğuz Aral'],0,'Murad Sezer.',1],
 [6,'Yarım ton baskı yöntemiyle fotoğrafın ilk yayımlandığı gazete ve yıl hangisidir?',['New York Daily Graphic, 1880','Illustrated London News, 1843','Servet-i Fünun, 1891','Wall Street Journal, 1856','Boston Globe, 1863'],0,'1880.',2],
 [6,'1891’de yayına başlayan ve sahibi, editörü, foto muhabiri aynı kişi olan dergi ve kişi hangisidir?',['Servet-i Fünun / Ahmet İhsan Tokgöz','Sebilürreşad / Şemsettin Sami','Mecmua-i Fünun / Yunus Nadi','Türk Yurdu / Ahmet Emin Yalman','Harp Mecmuası / Ruşen Eşref'],0,'Ahmet İhsan Tokgöz.',1],
@@ -1067,6 +1075,7 @@ ck:[
 [1,'Kaynağın amaçladığı davranış değişikliğinin alıcıdaki etkilerinden biri hangisidir?',['Alıcının bilgi düzeyindeki değişme','Konuşma şeklinin değişmesi','Araçların değişmesi','Geribildirim sıklığı','Sürecin aksaması'],0,'Bilgi, tutum, davranış değişimi.',1],
 [1,'Aşağıdakilerden hangisi kodaçma becerisidir?',['Dinleme','Kanal','Gürültü','Yansıma','Susma'],0,'Alıcı dinleyerek kodaçar.',1],
 [1,'Etkileşim kavramıyla ilgili hangisi yanlıştır?',['Geleneksel ortamlardaki izleyicinin pasif rol üstlenerek kullanıcıya dönüşmesidir.','Kişilerarası faaliyeti açıklamak için kullanılır.','Etki doğuran faaliyettir.','Kullanıcının ortamın içeriğini değiştirebilmesidir.','En az iki nesne arasında iletişim gerektirir.'],0,'Etkileşimde kullanıcı aktiftir.',4],
+[1,'Kaynak tarafından kodlanan iletinin fiziksel olarak gönderildiği araç ya da kanala ne denir?',['Oluk','Alıcı','Yansıma','Geribildirim','Kodaçma'],0,'Oluk = kanal.',1],
 [2,'Kişinin kendine soru sorup cevap aradığı, özeleştiri yaptığı iletişim türü hangisidir?',['Birey içi iletişim','Bireylerarası','Grup','Kitle','Sözsüz'],0,'Bireyin kendisiyle iletişimi.',6],
 [2,'Simgelerin dışa vurulmadan kişinin kendi içinde üretilmesi, iletilmesi ve yorumlanması nedir?',['Bireyin kendisiyle iletişimi','Bireylerarası iletişim','Grup iletişimi','Toplum iletişimi','Meta iletişim'],0,'Birey içi iletişim.',3],
 [2,'Bireylerarası iletişim sayılmak için gereken özelliklerden biri değildir?',['Toplum içinde yaşanması','Yüz yüze yakınlık','Çift yönlü olma','Sözlü-sözsüz mesaj','Karşılıklı mesaj alışverişi'],0,'Toplum içinde olması şart değildir.',1],
@@ -1493,6 +1502,7 @@ ck:[
 [8,'Tecrübe, bilgi, deneyim ve marka değeri gibi elle tutulamayan değerlerin bütünü nedir?',['Entelektüel sermaye','Zekâ sermayesi','Bilinç sermayesi','Psikolojik sermaye','Görsel sermaye'],0,'Entelektüel sermaye.',3],
 [8,'Lüks tüketim mallarının imajını başka ürün kategorilerine yansıtan imaj türü hangisidir?',['Transfer imajı','Kurum imajı','Tüketici imajı','Ürün imajı','Marka imajı'],0,'Transfer.',1],
 [8,'Keller’e göre marka unsurlarında dikkat edilecek kriterlerden biri değildir?',['Uygun maliyetli olma','Transfer edilebilirlik','Adapte edilebilirlik','Hafızada tutulabilirlik','Anlamlılık'],0,'Maliyet kriter değil.',1],
+[8,'Kurumsal iletişimin amaçlarıyla ilgili sınavda doğru kabul edilen ifade hangisidir?',['Hedef kitle ile kurum arasında karşılıklı iyi niyet temelini kurmak','Dağıtım kanallarını çeşitlendirmek','Ürün ambalajıyla tüketiciye mesaj vermek','Pazarlama iletişimini tek başına yönetmek','Ar-Ge yapmak'],0,'Sınavda I ve V doğru verildi; diğerleri pazarlamanın işidir.',1],
 [8,'Kurumların maskot kullanması Keller’e göre hangi kriterle ilgilidir?',['Hafızada tutulabilir olma','Hoşlanılabilirlik','Transfer edilebilirlik','Anlamlılık','Adapte edilebilirlik'],0,'Farkındalık.',1],
 [8,'Kurumun paydaşlarınca öyle görülmek istediği imaj türü hangisidir?',['İstenen imaj','Pozitif imaj','Negatif imaj','Mevcut imaj','Şemsiye imajı'],0,'İstenen imaj.',1],
 [8,'Kurumun kendini algıladığı imajın karşıtı olan, başkalarının zihnindeki imaj hangisidir?',['Yabancı imaj','Transfer imajı','Marka imajı','Kurum imajı','Ürün imajı'],0,'Yabancı imaj.',1],
@@ -1551,7 +1561,12 @@ freq:[['Lobicilik tanımı',5,3],['Siyasal reklam',5,2],['İletişimsizlik: kriz
 strat:'Ara sınav ünite 1–4 (kavramlar, propaganda-kampanya, lobicilik, kriz) üzerinde çok tekrarlı. Dönem sonunda <mark>ilk 4 soru ünite 1–4’ten, 5–8 hitabet (Ü5), 9–12 iletişim araçları (Ü6), 13–16 halkla ilişkiler (Ü7), 17–20 imaj-itibar-marka (Ü8)</mark>. Yani 16 soru vize sonrası ünitelerden geliyor: SWOT/PEST/SMART+C, Fombrun, Keller, imaj türleri ve beden dili detaylarına iyi çalış.',
 son:[['Ünite 1',['ABD, II. Dünya Savaşı sonrası · Wolton: politikacı-gazeteci-kamuoyu','Kamuoyu: birey + toplum; ilk aşama kitle davranışı, son kurumsal karar · Machiavelli','Tanımlayıcı model · söylem analizi · Jensen 6 kategori · 1975 Milliyet · Tansu Çiller 1995']],['Ünite 2',['Propaganda 1622 Katolik Kilisesi','Gösterişli genelleme (mutlu yarınlar) · simgeler (türkü) · ad takma · şişirme','Siyasal reklam = yer-zaman satın alma · kampanya stratejik, planlı · en zor ikna: bilinçli seçmen']],['Ünite 3',['Lobicilik: karar alıcıyı etkileme · Grant’in otel lobisi','II. Abdülhamit · 1924 Türk Teavün Cemiyeti','Dolaylı = grass roots · kolektif = lobiciye lobi · etnik saldırgan · yerel = kalkınma ajansı · teknolojik tür yok']],['Ünite 4',['Temel sebep iletişimsizlik · vali · AA 1920 (1921 değil)','Modern kriz geniş etkili (sınırlı değil)','Destekleyici tavır, aşkınlık, tazminat · provokasyon · nota → ültimatom · büyükelçi']],['Ünite 5',['Hitabet: veri + gerçek + his · iddiada bulunma değil · 7 gün hazırlık','Parmak uçlarını birleştirmek doğru · kalem ısırmak yanlış','Siyah güç · lacivert disiplin · tokalaşma kısa · renk, giyim, simge (ses hızı değil)']],['Ünite 6',['Radyo 1927 Sirkeci · naklen 1932 Ayasofya · ilk TV İTÜ','Dördüncü güç · işlevler toplumsal-siyasal-ekonomik · 3 etki dönemi','Hipodermik şırınga · suskunluk sarmalı · diyalojik iletişim (Grunig-Hunt)']],['Ünite 7',['Bilgi yönetimi: elde et → işle → yorumla → paylaş → kullan → sakla','Organik yapı · Cutlip-Center-Broom (bütçeleme yok) · SMART+C','SWOT (eylem yok) · PEST (fırsat yok) · Hovland–Lasswell · McGuire zeki zor ikna · maruz kalma']],['Ünite 8',['Kurumsal iletişim = paydaş koordinasyonu (Ar-Ge değil) · paydaş','Fombrun itibar · Geçikli (para değil) · entelektüel sermaye','Transfer, istenen, yabancı imaj · Keller: maskot = hafızada tutulabilirlik (maliyet değil)']]]
 });
-const PLAN=[['1. adım','Ünite özetini oku; kırmızı “Sınavda çıkar” ve yeşil “Sınavda çıktı” kutularına özellikle bak.'],['2. adım','<b>Ezber</b> sekmesinde kartları çevir, bildiklerini ele.'],['3. adım','<b>Çıkmış Sorular</b>’da o ünitenin sorularını çöz. Yanlışların <b>Yanlışlarım</b>’a gider.'],['Son hafta','Her ders için <b>Deneme 1</b> ve <b>Deneme 2</b>’yi süre tutarak çöz (20 soru, ~25 dk).'],['Sınav sabahı','<b>Son Gün</b> ve <b>Karıştırılanlar</b> sayfalarına göz at.']];
+/* geçmiş dönem sonu sınavları: çıkmış soru indeksleri, orijinal sırada */
+C.find(c=>c.k==='med').gs=[{"y":"2025-2026","q":[3,19,50,62,42,93,32,91,103,101,102,88,116,111,117,118,120,127,128,129]},{"y":"2024-2025","q":[14,24,50,69,110,42,82,87,88,96,99,98,111,112,108,106,121,126,122,120]},{"y":"2023-2024","q":[17,19,49,74,83,42,85,86,97,98,99,100,109,108,111,105,130,123,124,125]},{"y":"2023","q":[43,60,81,32,84,89,90,88,94,95,96,105,106,107,108,119,120,121,122]},{"y":"2022","q":[15,1,33,16,19,52,69,81,83,92,32,99,104,95,113,114,115,132,121,131]}];
+C.find(c=>c.k==='hab').gs=[{"y":"2025-2026","q":[11,25,48,55,86,87,88,89,101,107,102,97,119,110,120,116,130,124,131]},{"y":"2024-2025","q":[15,25,48,55,84,85,53,99,95,94,80,100,115,116,117,118,125,124,128,129]},{"y":"2023-2024","q":[0,29,60,69,38,81,82,53,80,97,92,98,110,112,113,114,126,127,122,125]},{"y":"2023","q":[2,35,48,54,81,82,83,108,93,94,96,110,111,112,113,124,122,123]},{"y":"2022","q":[103,92,104,77,132,83,134,121,54,110,105,90,91,133,59,12,23,38]}];
+C.find(c=>c.k==='huk').gs=[{"y":"2025-2026","q":[9,23,42,65,89,90,91,82,97,98,104,105,116,117,118,119,126,121,123,129]},{"y":"2024-2025","q":[2,26,43,58,94,81,88,85,102,103,97,100,113,114,115,109,80,121,127,128]},{"y":"2023-2024","q":[13,21,36,64,82,83,84,85,98,99,101,96,108,111,110,112,124,121,80,125]},{"y":"2023","q":[2,14,28,16,36,50,75,63,81,86,87,95,97,98,107,109,110,120,122,123]},{"y":"2022","q":[5,0,15,27,33,46,58,79,83,92,93,97,103,106,108,113,128,123,130]}];
+C.find(c=>c.k==='siy').gs=[{"y":"2025-2026","q":[30,34,50,67,90,91,83,92,103,102,104,105,108,119,133,116,129,132,120,124]},{"y":"2024-2025","q":[30,32,61,52,84,87,88,96,83,101,102,100,116,133,117,109,134,135,130,131]},{"y":"2023-2024","q":[19,26,54,76,84,82,86,83,96,98,99,100,114,109,115,112,128,24,126,124]},{"y":"2023","q":[30,31,57,62,82,83,84,85,95,97,98,99,108,109,110,111,123,125,126,127]},{"y":"2022","q":[67,38,51,45,39,89,40,93,101,82,106,94,24,136,122,113,126,121,125,118]}];
+const PLAN=[['1. adım','Ünite özetini oku; kırmızı “Sınavda çıkar” ve yeşil “Sınavda çıktı” kutularına özellikle bak.'],['2. adım','<b>Ezber</b> sekmesinde kartları çevir, bildiklerini ele.'],['3. adım','<b>Çıkmış Sorular</b>’da o ünitenin sorularını çöz. Yanlışların <b>Yanlışlarım</b>’a gider.'],['4. adım','<b>Geçmiş Sınavlar</b>’dan son yılların finallerini sınav sırasıyla çöz.'],['Son hafta','Her ders için <b>Deneme 1</b> ve <b>Deneme 2</b>’yi süre tutarak çöz (20 soru, ~25 dk).'],['Sınav sabahı','<b>Son Gün</b> ve <b>Karıştırılanlar</b> sayfalarına göz at.']];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const L="ABCDE";
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -1582,7 +1597,11 @@ function unitHTML(c,n,u){
  return `<section class="view" id="v-${c.k}-u${n}"><div class="hero"><div class="wrap"><div class="k">Ünite ${n}</div><h2>${u.t}</h2><p>${u.s||''}</p></div></div><div class="wrap"><div class="ucols">${h}</div>${nq?`<p style="text-align:center;margin-top:22px"><a class="btn" style="text-decoration:none;display:inline-flex;align-items:center" href="#${c.k}-cikq" data-uf="${n}">Bu ünitenin ${nq} çıkmış sorusunu çöz →</a></p>`:''}<div class="donebtn"><button data-done="${c.k}-u${n}">Bu üniteyi bitirdim</button></div></div></section>`;
 }
 /* soru kaynakları: 'c' = çıkmış, 'd0','d1' = denemeler */
-const SRC=(c,s)=>s==='c'?c.ck:c.d[+s.slice(1)];
+C.forEach(c=>{c.g=(c.gs||[]).map(e=>e.q.map(i=>c.ck[i]))});
+const SRC=(c,s)=>s==='c'?c.ck:s[0]==='g'?c.g[+s.slice(1)]:c.d[+s.slice(1)];
+const EX=(c,t,j)=>t==='g'?c.g[j]:c.d[j];
+const sk=(t,j)=>t==='g'?'g'+j:j;
+const gName=y=>y+' Dönem Sonu';
 const holder=document.getElementById('gen');
 C.forEach(c=>{
  let s=c.u.map((u,i)=>unitHTML(c,i+1,u)).join('');
@@ -1591,8 +1610,12 @@ C.forEach(c=>{
  s+=hero('ezber','Ezber kartları','Kartı çevir. Bildiysen “Bildim”, bilmediysen “Tekrar”. Bilmediklerin sona eklenir, bitene kadar döner.')+`<div class="ez" data-c="${c.k}"></div></div></section>`;
  s+=hero('cikq','Çıkmış Sorular','2022–2026 ara sınav ve dönem sonu sorularından, ünite ünite. Aynı soru birden çok yıl çıktıysa bir kez yazıldı ve kaç sınavda sorulduğu üstünde yazıyor.')+`<div class="filt" data-c="${c.k}"><button data-f="all" class="on">Hepsi</button>${c.u.map((_,i)=>`<button data-f="${i+1}">Ünite ${i+1}</button>`).join('')}</div><div class="qs" data-c="${c.k}"></div><div class="score"><span class="sc" data-c="${c.k}"></span><button class="reset" data-c="${c.k}">Baştan</button></div></div></section>`;
  (c.d||[]).forEach((d,j)=>{
-  s+=hero('den'+(j+1),'Deneme Sınavı '+(j+1),'20 soru, gerçek sınav gibi: tüm soruları işaretle, sonra “Sınavı bitir”e bas. Yarısı çıkmış soru tarzında, yarısı hiç sorulmamış ama çıkabilecek konulardan yeni sorular.','Deneme Sınavı · '+esc(c.s))+`<div class="dn" data-c="${c.k}" data-d="${j}"></div></div></section>`;
+  s+=hero('den'+(j+1),'Deneme Sınavı '+(j+1),'20 soru, gerçek sınav gibi: tüm soruları işaretle, sonra “Sınavı bitir”e bas. Yarısı çıkmış soru tarzında, yarısı hiç sorulmamış ama çıkabilecek konulardan yeni sorular.','Deneme Sınavı · '+esc(c.s))+`<div class="dn" data-c="${c.k}" data-t="d" data-d="${j}"></div></div></section>`;
  });
+ if(c.gs&&c.gs.length){
+  s+=hero('gs','Geçmiş Sınavlar','Son yılların dönem sonu (final) sınavları, sınavdaki sırasıyla. Her birini gerçek sınav gibi çöz, sonunda puanını gör.')+`<div class="gsl" data-c="${c.k}"></div></div></section>`;
+  c.gs.forEach((e,j)=>{s+=hero('gs'+j,gName(e.y),`${e.q.length} soru, sınavdaki sırasıyla. Sorular kendi cümlelerimle yeniden yazıldı. Tümünü işaretle, sonra “Sınavı bitir”e bas.`,'Geçmiş Sınav · '+esc(c.s))+`<p style="margin:14px 0 0"><a class="back2" href="#${c.k}-gs">← Geçmiş Sınavlar</a></p><div class="dn" data-c="${c.k}" data-t="g" data-d="${j}"></div></div></section>`});
+ }
  s+=hero('yanlis','Yanlışlarım','Çıkmış sorularda ve denemelerde yanlış yaptığın sorular burada birikir. Doğru bilince listeden çıkar.')+`<div class="qs" data-w="${c.k}"></div></div></section>`;
  if(c.freq)s+=hero('cikmis','Çıkmış Konular','Son sınavlarda neler, kaç kez soruldu?')+`<div class="ucols"><div class="sec" style="margin-top:0"><h3>Kaç sınavda soruldu? (${c.nx} sınav)</h3>${c.freq.map(([t,n,u])=>`<div style="margin:9px 0"><div style="display:flex;justify-content:space-between;gap:10px;font-size:15px"><span>${t} <span style="color:var(--mut);font-size:13px">Ü${u}</span></span><b style="white-space:nowrap">${n}/${c.nx}</b></div><div style="height:10px;border-radius:99px;background:var(--line);margin-top:4px;overflow:hidden"><i style="display:block;height:100%;width:${n/c.nx*100}%;border-radius:99px;background:${n>=5?'var(--bord)':n>=3?'color-mix(in srgb,var(--bord) 55%,#fff)':'var(--saf)'}"></i></div></div>`).join('')}<p style="font-size:14px;color:var(--mut);margin-top:8px">Aynı sınavda bir konudan iki soru gelse de 1 sayıldı.</p></div>${c.strat?blk(['krit',c.strat]):''}</div></div></section>`;
  if(c.son)s+=hero('songun','Son gün','Sınav sabahı 15 dakikada göz gezdir.')+`<div class="ucols">${c.son.map(([t,a])=>`<div class="sec" style="margin-top:0"><h3>${t}</h3><ul class="l">${a.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('')}</div></div></section>`;
@@ -1600,7 +1623,7 @@ C.forEach(c=>{
 });
 /* şık sırası: doğru cevabın yeri deterministik dağıtılır */
 function ordr(q,i,k){const n=q[2].length,rest=[...Array(n).keys()].filter(j=>j!==q[3]),p=(i*7+k.length*3+3)%n;rest.splice(p,0,q[3]);return rest}
-function badge(src,q){if(src==='c')return q[5]>1?`<span class="bdg">${q[5]} sınavda çıktı</span>`:`<span class="bdg">Çıktı</span>`;return q[5]==='y'?'<span class="bdg y">Yeni tarz</span>':'<span class="bdg">Çıkmış tarzı</span>'}
+function badge(src,q){if(src[0]==='g')return q[5]>1?`<span class="bdg">${q[5]} sınavda çıktı</span>`:'';if(src==='c')return q[5]>1?`<span class="bdg">${q[5]} sınavda çıktı</span>`:`<span class="bdg">Çıktı</span>`;return q[5]==='y'?'<span class="bdg y">Yeni tarz</span>':'<span class="bdg">Çıkmış tarzı</span>'}
 function qHTML(k,src,q,i,n,A,reveal){
  const sel=A[i],shown=reveal===undefined?sel!=null:reveal,ord=ordr(q,i,k+src);
  return `<div class="q${shown?' done':''}" data-i="${i}" data-k="${k}" data-s="${src}"><div class="n">Soru ${n} · Ünite ${q[0]} ${badge(src,q)}</div><h4>${q[1]}</h4>${ord.map((j,p)=>{let cl='';if(shown){if(j===q[3])cl=' dogru';else if(j===sel)cl=' yanlis'}else if(j===sel)cl=' sec1';return `<button class="opt${cl}" data-j="${j}"${shown?' disabled':''}>${L[p]}) ${q[2][j]}</button>`}).join('')}<div class="exp">${sel===q[3]?'<b>Doğru!</b> ':'<b>Doğru cevap '+L[ord.indexOf(q[3])]+'.</b> '}${q[4]}</div></div>`;
@@ -1618,33 +1641,33 @@ function renderQ(k){
  const done=list.filter(([,i])=>A[i]!=null),ok=done.filter(([q,i])=>A[i]===q[3]).length;
  sc.textContent=`${ok} / ${done.length} doğru · ${list.length} soru`;
 }
-function renderD(k,j){
- const c=C.find(x=>x.k===k),el=document.querySelector(`.dn[data-c="${k}"][data-d="${j}"]`);if(!el)return;
- const D=c.d[j];dnS[k]=dnS[k]||{};const st=dnS[k][j]=dnS[k][j]||{a:{},done:false};
+function renderD(k,j,t='d'){
+ const c=C.find(x=>x.k===k),el=document.querySelector(`.dn[data-c="${k}"][data-t="${t}"][data-d="${j}"]`);if(!el)return;
+ const D=EX(c,t,j),K=sk(t,j);dnS[k]=dnS[k]||{};const st=dnS[k][K]=dnS[k][K]||{a:{},done:false};
  const nA=Object.keys(st.a).length;
  let top='';
  if(st.done){const ok=D.filter((q,i)=>st.a[i]===q[3]).length,yan=D.filter((q,i)=>st.a[i]!=null&&st.a[i]!==q[3]).length,bos=D.length-ok-yan;
-  top=`<div class="result"><span>Puan</span><b>${ok*5}</b><span>100 üzerinden</span><div class="rr"><span style="color:var(--grn)">✓ ${ok} doğru</span><span style="color:var(--red)">✗ ${yan} yanlış</span><span>○ ${bos} boş</span></div></div>`}
- el.innerHTML=top+`<div class="qs">${D.map((q,i)=>qHTML(k,'d'+j,q,i,i+1,st.a,st.done)).join('')}</div><div class="score"><span>${st.done?'Sınav bitti':nA+' / '+D.length+' işaretlendi'}</span>${st.done?`<button class="dreset" data-c="${k}" data-d="${j}">Yeniden çöz</button>`:`<button class="dfin" data-c="${k}" data-d="${j}">Sınavı bitir</button>`}</div>`;
+  top=`<div class="result"><span>Puan</span><b>${Math.round(ok/D.length*100)}</b><span>100 üzerinden</span><div class="rr"><span style="color:var(--grn)">✓ ${ok} doğru</span><span style="color:var(--red)">✗ ${yan} yanlış</span><span>○ ${bos} boş</span></div></div>`}
+ el.innerHTML=top+`<div class="qs">${D.map((q,i)=>qHTML(k,t+j,q,i,i+1,st.a,st.done)).join('')}</div><div class="score"><span>${st.done?'Sınav bitti':nA+' / '+D.length+' işaretlendi'}</span>${st.done?`<button class="dreset" data-c="${k}" data-t="${t}" data-d="${j}">Yeniden çöz</button>`:`<button class="dfin" data-c="${k}" data-t="${t}" data-d="${j}">Sınavı bitir</button>`}</div>`;
 }
 function renderW(k){
  const c=C.find(x=>x.k===k),box=document.querySelector(`.qs[data-w="${k}"]`),W=(wrong[k]||[]).filter(id=>{const[s,i]=id.split(':');const Q=SRC(c,s);return Q&&Q[+i]});wans[k]=wans[k]||{};
- box.innerHTML=W.length?W.map((id,n)=>{const[s,i]=id.split(':');return qHTML(k,s,SRC(c,s)[+i],+i,n+1,wans[k][id]?{[i]:wans[k][id].v}:{})}).join(''):'<p class="empty">Henüz yanlışın yok. Çıkmış soruları ve denemeleri çözdükçe yanlış yaptığın sorular buraya gelir.</p>';
+ box.innerHTML=W.length?W.map((id,n)=>{const[s,i]=id.split(':');return qHTML(k,s,SRC(c,s)[+i],+i,n+1,wans[k][id]?{[i]:wans[k][id].v}:{})}).join(''):'<p class="empty">Henüz yanlışın yok. Çıkmış soruları, geçmiş sınavları ve denemeleri çözdükçe yanlış yaptığın sorular buraya gelir.</p>';
 }
 document.addEventListener('click',e=>{
  const o=e.target.closest('.opt');
  if(o){const qd=o.closest('.q'),k=qd.dataset.k,i=+qd.dataset.i,s=qd.dataset.s,c=C.find(x=>x.k===k),q=SRC(c,s)[i],j=+o.dataset.j;
   if(o.closest('[data-w]')){const id=s+':'+i;wans[k]=wans[k]||{};if(wans[k][id])return;wans[k][id]={v:j};addW(k,id,j===q[3]);const tmp=document.createElement('div');tmp.innerHTML=qHTML(k,s,q,i,qd.querySelector('.n').textContent.match(/\d+/)[0],{[i]:j});qd.replaceWith(tmp.firstChild);paint();return}
   if(s==='c'){const A=ans[k];if(A[i]!=null)return;A[i]=j;addW(k,'c:'+i,j===q[3]);renderQ(k);paint();return}
-  const dj=+s.slice(1),st=dnS[k][dj];if(st.done)return;if(st.a[i]===j)delete st.a[i];else st.a[i]=j;store.set('fn-den',dnS);
+  const t=s[0],dj=+s.slice(1),st=dnS[k][sk(t,dj)];if(st.done)return;if(st.a[i]===j)delete st.a[i];else st.a[i]=j;store.set('fn-den',dnS);
   const tmp=document.createElement('div');tmp.innerHTML=qHTML(k,s,q,i,i+1,st.a,false);qd.replaceWith(tmp.firstChild);
-  const sp=document.querySelector(`.dn[data-c="${k}"][data-d="${dj}"] .score span`);if(sp)sp.textContent=Object.keys(st.a).length+' / '+c.d[dj].length+' işaretlendi';return}
+  const sp=document.querySelector(`.dn[data-c="${k}"][data-t="${t}"][data-d="${dj}"] .score span`);if(sp)sp.textContent=Object.keys(st.a).length+' / '+EX(c,t,dj).length+' işaretlendi';return}
  const fin=e.target.closest('.dfin');
- if(fin){const k=fin.dataset.c,j=+fin.dataset.d,c=C.find(x=>x.k===k),st=dnS[k][j],bos=c.d[j].length-Object.keys(st.a).length;
+ if(fin){const k=fin.dataset.c,t=fin.dataset.t,j=+fin.dataset.d,c=C.find(x=>x.k===k),D=EX(c,t,j),st=dnS[k][sk(t,j)],bos=D.length-Object.keys(st.a).length;
   if(bos>0&&!fin.dataset.sure){fin.dataset.sure=1;fin.textContent=bos+' boş var, yine de bitir';return}
-  st.done=true;c.d[j].forEach((q,i)=>{if(st.a[i]!=null)addW(k,'d'+j+':'+i,st.a[i]===q[3])});store.set('fn-den',dnS);renderD(k,j);paint();window.scrollTo(0,0);return}
+  st.done=true;D.forEach((q,i)=>{if(st.a[i]!=null)addW(k,t==='g'?'c:'+c.gs[j].q[i]:'d'+j+':'+i,st.a[i]===q[3])});store.set('fn-den',dnS);renderD(k,j,t);if(t==='g')renderGL(k);paint();window.scrollTo(0,0);return}
  const dr=e.target.closest('.dreset');
- if(dr){const k=dr.dataset.c,j=+dr.dataset.d;dnS[k][j]={a:{},done:false};store.set('fn-den',dnS);renderD(k,j);paint();window.scrollTo(0,0);return}
+ if(dr){const k=dr.dataset.c,t=dr.dataset.t,j=+dr.dataset.d;dnS[k][sk(t,j)]={a:{},done:false};store.set('fn-den',dnS);renderD(k,j,t);if(t==='g')renderGL(k);paint();window.scrollTo(0,0);return}
  const fb=e.target.closest('.filt button');
  if(fb){const k=fb.parentElement.dataset.c;filt[k]=fb.dataset.f;fb.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===fb));renderQ(k);return}
  const uf=e.target.closest('[data-uf]');
@@ -1654,7 +1677,10 @@ document.addEventListener('click',e=>{
  const fl=e.target.closest('.flip');if(fl){fl.classList.toggle('on');return}
  const ez=e.target.closest('[data-ez]');if(ez){ezAct(ez.closest('.ez').dataset.c,ez.dataset.ez)}
 });
-C.forEach(c=>{renderQ(c.k);(c.d||[]).forEach((_,j)=>renderD(c.k,j))});
+function renderGL(k){const c=C.find(x=>x.k===k),el=document.querySelector(`.gsl[data-c="${k}"]`);if(!el)return;
+ el.innerHTML=c.gs.map((e,j)=>{const st=(dnS[k]||{})['g'+j],D=c.g[j];let r='Çözülmedi';if(st&&st.done){const ok=D.filter((q,i)=>st.a[i]===q[3]).length;r=`Puan <b>${Math.round(ok/D.length*100)}</b> · ${ok}/${D.length} doğru`}else if(st&&Object.keys(st.a).length)r=`Yarım kaldı · ${Object.keys(st.a).length}/${D.length}`;
+  return `<a class="gsi" href="#${k}-gs${j}"><b>${gName(e.y)}</b><span>${D.length} soru · ${r}</span><i>→</i></a>`}).join('')}
+C.forEach(c=>{renderQ(c.k);(c.d||[]).forEach((_,j)=>renderD(c.k,j));(c.g||[]).forEach((_,j)=>renderD(c.k,j,'g'));renderGL(c.k)});
 /* ezber */
 const deck=k=>{const c=C.find(x=>x.k===k);const d=[];c.u.forEach((u,i)=>(u.c||[]).forEach(f=>d.push([f[0],f[1],i+1])));(c.cmp||[]).forEach(x=>d.push([x[0]+'<br><small style="font-weight:500;opacity:.85">'+x[1]+' / '+x[3]+'</small>',`<b>${x[1]}:</b> ${x[2]}<br><br><b>${x[3]}:</b> ${x[4]}`,0]));return d};
 let known=store.get('fn-known',{});const ezs={};
@@ -1694,8 +1720,8 @@ function paint(){
  document.getElementById('hleft').innerHTML='<a class="back" href="#home">← Dersler</a>';
  document.getElementById('prog').textContent=`${cnt(k)}/${c.u.length}`;
  const nw=(wrong[k]||[]).length;
- const T=[...c.u.map((_,i)=>['u'+(i+1),'Ünite '+(i+1)]),['karis','Karıştırılanlar'],['ezber','Ezber'],['cikq','Çıkmış Sorular'],...(c.d||[]).map((_,j)=>['den'+(j+1),'Deneme '+(j+1),1]),['yanlis','Yanlışlarım'+(nw?' ('+nw+')':'')],['cikmis','Çıkmış Konular'],['songun','Son Gün']].filter(([id])=>document.getElementById('v-'+k+'-'+id));
- tabs.innerHTML=T.map(([id,t,ex])=>{const vid=k+'-'+id;return `<a href="#${vid}" class="${vid===v?'on':''}${done[vid]?' done':''}${ex?' ex':''}"><i class="ok"></i>${t}</a>`}).join('');
+ const T=[...c.u.map((_,i)=>['u'+(i+1),'Ünite '+(i+1)]),['karis','Karıştırılanlar'],['ezber','Ezber'],['cikq','Çıkmış Sorular'],...(c.d||[]).map((_,j)=>['den'+(j+1),'Deneme '+(j+1),1]),['gs','Geçmiş Sınavlar'],['yanlis','Yanlışlarım'+(nw?' ('+nw+')':'')],['cikmis','Çıkmış Konular'],['songun','Son Gün']].filter(([id])=>document.getElementById('v-'+k+'-'+id));
+ tabs.innerHTML=T.map(([id,t,ex])=>{const vid=k+'-'+id;return `<a href="#${vid}" class="${vid===v||(id==='gs'&&v.startsWith(k+'-gs'))?'on':''}${done[vid]?' done':''}${ex?' ex':''}"><i class="ok"></i>${t}</a>`}).join('');
  const on=tabs.querySelector('.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'});
 }
 function show(){
